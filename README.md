@@ -42,6 +42,20 @@ npm start
 - Rol tabanlı yetki (kullanıcı / yönetici) ve çoklu çalışma alanı tasarımı
 - Gerçek kullanıcılardan gelen geri bildirimle ürünü sürüm sürüm geliştirmek
 
+
+---
+
+## 🇬🇧 English
+
+**Break Queue** is a real-time web app that replaces paper lists and chat groups for managing call-center break queues.
+I built it to solve the break chaos in my own team; teams at two companies used it every day.
+
+**Features:** Google sign-in · real-time queue with an admin-set limit (next person moves to break automatically) · browser notification and sound when it's your turn · separate workspaces per company with admin-approved transfer requests · admin panel · daily logs with automatic rule checks (more than 3 breaks a day, or a new break within 1 hour) · downloadable daily and per-person reports · dark/light theme.
+
+**Tech:** React 19 · Firebase Realtime Database · Firebase Authentication · Firebase Hosting
+
+**Run locally:** `npm install` → copy `.env.example` to `.env.local` and add admin emails → `npm start`
+
 ---
 
 Geliştiren: **Recep Can Uygun** · [rcuygun.art](https://rcuygun.art)
